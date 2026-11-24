@@ -1,0 +1,14 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Settings that PatchWave needs to analyze, update and merge Renovate pull requests",
+  "commitBodyTable": true,
+  "gitIgnoredAuthors": ["288340492+patchwave[bot]@users.noreply.github.com"],
+  "rebaseWhen": "conflicted",
+  "packageRules": [
+    {
+      "description": "PatchWave decides when to merge",
+      "matchFileNames": ["**"],
+      "automerge": false
+    }
+  ]
+}
